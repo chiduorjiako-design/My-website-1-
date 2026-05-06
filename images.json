@@ -1,0 +1,13 @@
+{
+"images": [
+{ "src": "images/img1.jpg", "desc": "project 1"},
+{ "src": "images/img2.jpg", "desc": "project 2"},
+{ "src": "images/img3.jpg", "desc": "project 3"},
+{ "src": "images/img4.jpg", "desc": "project 4"},
+{ "src": "images/img5.jpg", "desc": "project 5"},
+{ "src": "images/img6.jpg", "desc": "project 6"},
+{ "src": "images/img7.jpg", "desc": "project 7"},
+{ "src": "images/img8.jpg", "desc": "project 8"},
+{ "src": "images/img9.jpg", "desc": "project 9"}
+]
+}
